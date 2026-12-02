@@ -23,8 +23,8 @@ A lightweight, fast Python command-line utility to programmatically change wallp
 
 1. Clone or download this repository to your system:
    ```bash
-   git clone https://github.com/yourusername/cachy_scripts.git
-   cd cachy_scripts
+   git clone https://github.com/YalcinSarioglu/kwall.git
+   cd kwall
    ```
 
 2. (Optional but recommended) Create a virtual environment and install dependencies:
@@ -41,11 +41,11 @@ A lightweight, fast Python command-line utility to programmatically change wallp
 
 4. (Optional but highly recommended) Create an alias to run it from anywhere. Open your shell configuration (e.g., `~/.bashrc`, `~/.zshrc`, or `~/.bash_aliases`) and add:
    ```bash
-   alias kwall="/absolute/path/to/cachy_scripts/wallpaper.py"
+   alias kwall="/absolute/path/to/kwall/wallpaper.py"
    ```
    *Replace `/absolute/path/to/` with the actual path to the directory containing the script.*
 
-3. Reload your shell configuration:
+5. Reload your shell configuration:
    ```bash
    source ~/.bashrc
    ```
@@ -89,7 +89,7 @@ If you have a link to a specific image, you can download and set it instantly:
 ```
 
 ### 5. Fetch and Set a Random Online Wallpaper
-Download a random 1920x1080 image and set it immediately:
+Download a random image and set it immediately:
 ```bash
 ./wallpaper.py fetch
 ```
@@ -97,35 +97,6 @@ Fetch a random image matching a keyword or category (e.g. "nature", "space", "mi
 ```bash
 ./wallpaper.py fetch "space"
 ```
-Specify a custom resolution (e.g., for a 1440p monitor):
-```bash
-./wallpaper.py fetch --res 2560 1440
-```
-
-## Pushing to GitHub
-
-To store this utility on your GitHub profile:
-
-1. Initialize Git in the project directory:
-   ```bash
-   git init
-   ```
-2. Add the files to your staging area:
-   ```bash
-   git add .
-   ```
-3. Commit the changes:
-   ```bash
-   git commit -m "Initial commit: KDE Plasma wallpaper changer script"
-   ```
-4. Create a new repository on GitHub.
-5. Link your local repository to GitHub and push:
-   ```bash
-   git branch -M main
-   git remote add origin https://github.com/your-username/your-repository-name.git
-   git push -u origin main
-   ```
-
 ## License
 
 This project is licensed under the MIT License.
